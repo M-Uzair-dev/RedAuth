@@ -2,6 +2,8 @@
 
 A production-ready Express + TypeScript authentication backend. Secure, device-aware sessions out of the box — drop it in and build on top.
 
+[Live demo](https://redauth.uzairmanan.com) · [Case study](https://uzairmanan.com/work/redauth.html) · [How it catches a stolen refresh token](https://uzairmanan.com/blog/redauth-catching-a-stolen-token.html)
+
 > All code is hand-written with zero AI-generated code.
 
 **Author:** Uzair Manan
